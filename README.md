@@ -9,7 +9,7 @@ Egresado de Ingeniería en Informática — Duoc UC, 2026
 Título profesional en trámite | Santiago, Chile
 
 [![Portfolio](https://img.shields.io/badge/Portafolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://matias-torres-portafolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matias-torres-b312b8412/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matias-torres-dev/)
 ![Open to Work](https://img.shields.io/badge/Disponible_para_trabajar-15803D?style=for-the-badge)
 
 </div>
